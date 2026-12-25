@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="480" viewBox="0 0 1060 480" role="img" aria-label="Markdown to portrait and landscape layouts">
+  <rect width="1060" height="480" fill="#122e35"/>
+  <g font-family="Consolas,monospace" font-size="28" font-weight="bold">
+    <g fill="#d9f879"><text x="46" y="64">01 / SOURCE</text><text x="397" y="64">02 / XHS</text><text x="708" y="64">03 / X</text></g>
+    <g stroke="#d9f879" stroke-width="4" fill="none">
+      <path d="M50 102H232L280 150V378H50Z M232 102V150H280 M306 238H362M344 220L362 238L344 256"/>
+      <path d="M71 239H246 M71 268H216 M71 297H240 M71 326H160"/>
+    </g>
+    <text x="72" y="202" fill="#d9f879" font-size="54">.md</text>
+    <rect x="397" y="101" width="218" height="290" fill="#f5f6f0"/>
+    <rect x="660" y="157" width="350" height="197" fill="#f5f6f0"/>
+    <g fill="#006a5a"><rect x="419" y="126" width="49" height="11"/><rect x="681" y="178" width="49" height="11"/></g>
+    <path fill="#122e35" d="M419 156h146v24H419zM419 188h102v24H419zM681 212h128v23H681zM681 244h100v23H681z"/>
+    <g stroke="#456269" stroke-width="7"><path d="M419 244H591 M419 272H563 M419 300H576 M835 216H988 M835 248H961 M835 280H976"/></g>
+    <path fill="#006a5a" d="M419 329h172v33H419zM681 292h126v36H681z"/>
+    <g fill="#f5f6f0" text-anchor="middle"><text x="167" y="442">MARKDOWN</text><text x="507" y="442">1242 × 1660</text><text x="835" y="442">1600 × 900</text></g>
+  </g>
+</svg>

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Onion 开发手记"
+  short_description: "把项目记录写成有证据的中文开发手记，分开实测结果和计划"
+  default_prompt: "用 $onion-devlog 把这段项目记录写成 X 和小红书草稿，保留测试条件并列出还缺的证据。"

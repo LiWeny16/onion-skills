@@ -1,0 +1,4 @@
+interface:
+  display_name: "Onio 图文排版"
+  short_description: "从 Markdown 母稿生成小红书图组和 X 横图，保留原始截图和可编辑排版"
+  default_prompt: "用 $xiaohongshu-card-generator 把这篇 Markdown 和已有截图排成小红书图组及 X 配图，保留源文件和素材说明。"
